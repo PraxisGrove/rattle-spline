@@ -1,0 +1,6 @@
+{
+  "name": "rattle_spline_formal",
+  "mounts": {
+    "std": "../.antt-std"
+  }
+}
